@@ -1,0 +1,13 @@
+# Environment & Vercel
+.env
+.env.*
+!.env.example
+.vercel/
+node_modules/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
